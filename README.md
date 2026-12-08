@@ -1,2 +1,2 @@
-# irai
+# irAi
 Integrated Resource Ai
